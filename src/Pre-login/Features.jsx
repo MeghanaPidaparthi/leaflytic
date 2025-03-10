@@ -39,7 +39,7 @@ export default function Features() {
         </div>
 
         {/* Features Section */}
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-8 mt-12">
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-8 mt-12">
           {features.map((feature, index) => (
             <div
               key={index}

@@ -1,12 +1,18 @@
 # Python
 __pycache__/
 *.pyc
-.venv/
+.venv
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Node
+node_modules/
+frontend/dist/
+*.tsbuildinfo
 
 # secrets, data and model weights never go in git
 .env
-data/raw/
+data/raw
 *.pt
 *.pth
 *.onnx
-.ipynb_checkpoints/

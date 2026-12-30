@@ -1,0 +1,443 @@
+{
+  "E1": {
+    "lab_test": {
+      "accuracy": 0.9472,
+      "accuracy_95ci": [
+        0.9333,
+        0.9602
+      ],
+      "macro_f1": 0.9471,
+      "n": 1080
+    },
+    "field_val": {
+      "accuracy": 0.1994,
+      "accuracy_95ci": [
+        0.1554,
+        0.2463
+      ],
+      "macro_f1": 0.1551,
+      "n": 341
+    },
+    "field_test": {
+      "accuracy": 0.1949,
+      "accuracy_95ci": [
+        0.1483,
+        0.2458
+      ],
+      "macro_f1": 0.1832,
+      "n": 236
+    }
+  },
+  "E2": {
+    "lab_test": {
+      "accuracy": 0.9722,
+      "accuracy_95ci": [
+        0.962,
+        0.9815
+      ],
+      "macro_f1": 0.9721,
+      "n": 1080
+    },
+    "field_val": {
+      "accuracy": 0.2082,
+      "accuracy_95ci": [
+        0.1642,
+        0.2551
+      ],
+      "macro_f1": 0.1726,
+      "n": 341
+    },
+    "field_test": {
+      "accuracy": 0.339,
+      "accuracy_95ci": [
+        0.2797,
+        0.3983
+      ],
+      "macro_f1": 0.3044,
+      "n": 236
+    }
+  },
+  "E3": {
+    "lab_test": {
+      "accuracy": 0.3509,
+      "accuracy_95ci": [
+        0.3213,
+        0.3806
+      ],
+      "macro_f1": 0.3242,
+      "n": 1080
+    },
+    "field_val": {
+      "accuracy": 0.7009,
+      "accuracy_95ci": [
+        0.6481,
+        0.7507
+      ],
+      "macro_f1": 0.6805,
+      "n": 341
+    },
+    "field_test": {
+      "accuracy": 0.6356,
+      "accuracy_95ci": [
+        0.5763,
+        0.6949
+      ],
+      "macro_f1": 0.6287,
+      "n": 236
+    }
+  },
+  "E4": {
+    "lab_test": {
+      "accuracy": 0.6204,
+      "accuracy_95ci": [
+        0.5907,
+        0.6482
+      ],
+      "macro_f1": 0.6168,
+      "n": 1080
+    },
+    "field_val": {
+      "accuracy": 0.6979,
+      "accuracy_95ci": [
+        0.6452,
+        0.7478
+      ],
+      "macro_f1": 0.674,
+      "n": 341
+    },
+    "field_test": {
+      "accuracy": 0.6907,
+      "accuracy_95ci": [
+        0.6314,
+        0.75
+      ],
+      "macro_f1": 0.6783,
+      "n": 236
+    }
+  },
+  "final": {
+    "model": "E3",
+    "temperature": 0.9,
+    "threshold": 0.6,
+    "field_test_ece_before": 0.0461,
+    "field_test_ece_after": 0.0747,
+    "field_test_top3_accuracy": 0.8814,
+    "field_test_coverage": 0.5975,
+    "field_test_accuracy_when_answering": 0.7943,
+    "val_sweep": [
+      {
+        "threshold": 0.0,
+        "coverage": 1.0,
+        "accuracy": 0.7009
+      },
+      {
+        "threshold": 0.05,
+        "coverage": 1.0,
+        "accuracy": 0.7009
+      },
+      {
+        "threshold": 0.1,
+        "coverage": 1.0,
+        "accuracy": 0.7009
+      },
+      {
+        "threshold": 0.15,
+        "coverage": 0.9941,
+        "accuracy": 0.705
+      },
+      {
+        "threshold": 0.2,
+        "coverage": 0.9912,
+        "accuracy": 0.7041
+      },
+      {
+        "threshold": 0.25,
+        "coverage": 0.9765,
+        "accuracy": 0.7087
+      },
+      {
+        "threshold": 0.3,
+        "coverage": 0.9531,
+        "accuracy": 0.7231
+      },
+      {
+        "threshold": 0.35,
+        "coverage": 0.912,
+        "accuracy": 0.7363
+      },
+      {
+        "threshold": 0.4,
+        "coverage": 0.8739,
+        "accuracy": 0.7517
+      },
+      {
+        "threshold": 0.45,
+        "coverage": 0.8328,
+        "accuracy": 0.7641
+      },
+      {
+        "threshold": 0.5,
+        "coverage": 0.7713,
+        "accuracy": 0.7871
+      },
+      {
+        "threshold": 0.55,
+        "coverage": 0.7097,
+        "accuracy": 0.7893
+      },
+      {
+        "threshold": 0.6,
+        "coverage": 0.6657,
+        "accuracy": 0.8106
+      },
+      {
+        "threshold": 0.65,
+        "coverage": 0.6158,
+        "accuracy": 0.8238
+      },
+      {
+        "threshold": 0.7,
+        "coverage": 0.5689,
+        "accuracy": 0.8454
+      },
+      {
+        "threshold": 0.75,
+        "coverage": 0.5103,
+        "accuracy": 0.8678
+      },
+      {
+        "threshold": 0.8,
+        "coverage": 0.4721,
+        "accuracy": 0.8758
+      },
+      {
+        "threshold": 0.85,
+        "coverage": 0.4164,
+        "accuracy": 0.8732
+      },
+      {
+        "threshold": 0.9,
+        "coverage": 0.3372,
+        "accuracy": 0.887
+      },
+      {
+        "threshold": 0.95,
+        "coverage": 0.1848,
+        "accuracy": 0.9524
+      }
+    ],
+    "test_sweep": [
+      {
+        "threshold": 0.0,
+        "coverage": 1.0,
+        "accuracy": 0.6356
+      },
+      {
+        "threshold": 0.05,
+        "coverage": 1.0,
+        "accuracy": 0.6356
+      },
+      {
+        "threshold": 0.1,
+        "coverage": 1.0,
+        "accuracy": 0.6356
+      },
+      {
+        "threshold": 0.15,
+        "coverage": 1.0,
+        "accuracy": 0.6356
+      },
+      {
+        "threshold": 0.2,
+        "coverage": 0.9873,
+        "accuracy": 0.6438
+      },
+      {
+        "threshold": 0.25,
+        "coverage": 0.9534,
+        "accuracy": 0.6578
+      },
+      {
+        "threshold": 0.3,
+        "coverage": 0.9322,
+        "accuracy": 0.6727
+      },
+      {
+        "threshold": 0.35,
+        "coverage": 0.9025,
+        "accuracy": 0.6854
+      },
+      {
+        "threshold": 0.4,
+        "coverage": 0.822,
+        "accuracy": 0.6907
+      },
+      {
+        "threshold": 0.45,
+        "coverage": 0.7585,
+        "accuracy": 0.7207
+      },
+      {
+        "threshold": 0.5,
+        "coverage": 0.6992,
+        "accuracy": 0.7455
+      },
+      {
+        "threshold": 0.55,
+        "coverage": 0.661,
+        "accuracy": 0.7628
+      },
+      {
+        "threshold": 0.6,
+        "coverage": 0.5975,
+        "accuracy": 0.7943
+      },
+      {
+        "threshold": 0.65,
+        "coverage": 0.5424,
+        "accuracy": 0.8125
+      },
+      {
+        "threshold": 0.7,
+        "coverage": 0.4873,
+        "accuracy": 0.8435
+      },
+      {
+        "threshold": 0.75,
+        "coverage": 0.428,
+        "accuracy": 0.8812
+      },
+      {
+        "threshold": 0.8,
+        "coverage": 0.3856,
+        "accuracy": 0.9011
+      },
+      {
+        "threshold": 0.85,
+        "coverage": 0.3305,
+        "accuracy": 0.9231
+      },
+      {
+        "threshold": 0.9,
+        "coverage": 0.2712,
+        "accuracy": 0.9531
+      },
+      {
+        "threshold": 0.95,
+        "coverage": 0.1653,
+        "accuracy": 0.9744
+      }
+    ],
+    "field_test_accuracy_through_api_code": 0.6441
+  },
+  "per_class_field_test": {
+    "apple_scab": {
+      "n": 10,
+      "recall": 0.7
+    },
+    "apple_healthy": {
+      "n": 9,
+      "recall": 0.778
+    },
+    "apple_cedar_rust": {
+      "n": 10,
+      "recall": 0.7
+    },
+    "pepper_bacterial_spot": {
+      "n": 9,
+      "recall": 0.556
+    },
+    "pepper_healthy": {
+      "n": 8,
+      "recall": 0.25
+    },
+    "blueberry_healthy": {
+      "n": 11,
+      "recall": 0.455
+    },
+    "cherry_healthy": {
+      "n": 10,
+      "recall": 0.6
+    },
+    "corn_gray_leaf_spot": {
+      "n": 4,
+      "recall": 0.5
+    },
+    "corn_northern_leaf_blight": {
+      "n": 12,
+      "recall": 0.583
+    },
+    "corn_common_rust": {
+      "n": 10,
+      "recall": 0.8
+    },
+    "peach_healthy": {
+      "n": 9,
+      "recall": 0.778
+    },
+    "potato_early_blight": {
+      "n": 8,
+      "recall": 0.625
+    },
+    "potato_late_blight": {
+      "n": 8,
+      "recall": 0.25
+    },
+    "raspberry_healthy": {
+      "n": 7,
+      "recall": 1.0
+    },
+    "soybean_healthy": {
+      "n": 8,
+      "recall": 0.625
+    },
+    "squash_powdery_mildew": {
+      "n": 6,
+      "recall": 0.833
+    },
+    "strawberry_healthy": {
+      "n": 8,
+      "recall": 1.0
+    },
+    "tomato_early_blight": {
+      "n": 9,
+      "recall": 0.556
+    },
+    "tomato_septoria": {
+      "n": 11,
+      "recall": 0.909
+    },
+    "tomato_bacterial_spot": {
+      "n": 9,
+      "recall": 0.333
+    },
+    "tomato_late_blight": {
+      "n": 10,
+      "recall": 0.5
+    },
+    "tomato_mosaic_virus": {
+      "n": 10,
+      "recall": 0.1
+    },
+    "tomato_yellow_leaf_curl": {
+      "n": 6,
+      "recall": 0.833
+    },
+    "tomato_healthy": {
+      "n": 8,
+      "recall": 0.5
+    },
+    "tomato_leaf_mold": {
+      "n": 6,
+      "recall": 0.667
+    },
+    "grape_black_rot": {
+      "n": 8,
+      "recall": 0.875
+    },
+    "grape_healthy": {
+      "n": 12,
+      "recall": 0.917
+    }
+  }
+}

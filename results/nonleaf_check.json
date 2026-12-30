@@ -1,0 +1,10 @@
+{
+  "photos": 16,
+  "abstained": 15,
+  "answered_anyway": {
+    "coffee": {
+      "class_id": "blueberry_healthy",
+      "probability": 0.7497
+    }
+  }
+}

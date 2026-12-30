@@ -1,0 +1,87 @@
+{
+  "apple_scab": {
+    "summary": "A fungal disease that needs wet leaves to infect. It survives winter in fallen leaves.",
+    "steps": ["Rake up and destroy fallen leaves, or chop them with a mulching mower.", "Prune to open the canopy so leaves dry quickly.", "Fungicides only protect healthy tissue. Once spots are visible in the tree they will not control the disease, so plan for next spring.", "When replanting, choose a scab-resistant or immune variety."],
+    "sources": [{"title": "Apple scab of apples and crabapples (University of Minnesota Extension)", "url": "https://extension.umn.edu/plant-diseases/apple-scab"}]
+  },
+  "apple_cedar_rust": {
+    "summary": "A fungal rust that moves between apples and junipers or red cedars.",
+    "steps": ["Check nearby junipers and red cedars in late winter and prune out brown, woody galls before they turn orange and gelatinous.", "Avoid planting junipers within several hundred yards of apples. This reduces the disease but does not eliminate it.", "When replanting, choose an apple variety with rust resistance."],
+    "sources": [{"title": "Cedar-apple rust and related rust diseases (University of Minnesota Extension)", "url": "https://extension.umn.edu/plant-diseases/cedar-apple-rust"}]
+  },
+  "pepper_bacterial_spot": {
+    "summary": "A bacterial disease that usually arrives on infected seed or transplants. Infected plants cannot be cured.",
+    "steps": ["Remove transplants that show symptoms.", "Avoid overhead watering, and do not handle plants while they are wet.", "Bury or remove crop debris at the end of the season, and rotate away from pepper and tomato for at least a year.", "Next season, use certified disease-free seed or a resistant pepper variety. Do not rely on copper alone, because resistance to it is well documented."],
+    "sources": [{"title": "Bacterial spot of tomato and pepper (University of Minnesota Extension)", "url": "https://extension.umn.edu/disease-management/bacterial-spot-tomato-and-pepper"}]
+  },
+  "corn_gray_leaf_spot": {
+    "summary": "A fungal disease that survives in corn debris on the soil surface, so it is worse where corn follows corn.",
+    "steps": ["Rotate away from corn, and use tillage where it suits your soil.", "Choose a resistant hybrid next season.", "Fungicide usually pays off only on susceptible hybrids with high yield potential in long humid spells. Scout before deciding."],
+    "sources": [{"title": "Gray leaf spot on corn (University of Minnesota Extension)", "url": "https://extension.umn.edu/corn-pest-management/gray-leaf-spot-corn"}, {"title": "Gray leaf spot of corn (Crop Protection Network)", "url": "https://cropprotectionnetwork.org/encyclopedia/gray-leaf-spot-of-corn"}]
+  },
+  "corn_northern_leaf_blight": {
+    "summary": "A fungal disease that overwinters on corn residue. Spores can also blow in from other fields.",
+    "steps": ["Plant hybrids rated resistant to northern corn leaf blight.", "Rotate crops and manage residue to lower the amount of fungus in the field.", "If fungicide is justified, applications around tasseling and silking have performed best in trials."],
+    "sources": [{"title": "Northern corn leaf blight (University of Minnesota Extension)", "url": "https://extension.umn.edu/corn-pest-management/northern-corn-leaf-blight"}, {"title": "An overview of northern corn leaf blight (Crop Protection Network)", "url": "https://cropprotectionnetwork.org/publications/an-overview-of-northern-corn-leaf-blight"}]
+  },
+  "corn_common_rust": {
+    "summary": "A fungal rust favoured by long cool, wet spells. It rarely reduces yield in commercial hybrids.",
+    "steps": ["Most field corn hybrids are resistant enough that fungicide is unnecessary.", "Watch sweet corn and seed corn more closely, because they can be susceptible.", "Rule out southern rust, whose pustules sit mostly on the upper leaf surface and which is more likely to need treatment."],
+    "sources": [{"title": "Common rust on corn (University of Minnesota Extension)", "url": "https://extension.umn.edu/corn-pest-management/common-rust-corn"}, {"title": "An overview of southern rust (Crop Protection Network)", "url": "https://cropprotectionnetwork.org/publications/an-overview-of-southern-rust"}]
+  },
+  "potato_early_blight": {
+    "summary": "A fungal disease that survives in infected plant debris and affects both potato and tomato.",
+    "steps": ["Keep foliage dry. Use drip irrigation instead of overhead watering.", "Remove or bury infected plants at the end of the season.", "Rotate out of potato, tomato and related crops for at least two years."],
+    "sources": [{"title": "Early blight in tomato and potato (University of Minnesota Extension)", "url": "https://extension.umn.edu/disease-management/early-blight-tomato-and-potato"}]
+  },
+  "potato_late_blight": {
+    "summary": "A fast-spreading water mold. Act quickly, and get the diagnosis confirmed locally.",
+    "steps": ["If only a few plants are infected, remove and destroy them so it does not spread through the field.", "Destroy potato cull piles before the season starts, and remove volunteer plants, because infected tubers carry it over.", "Fungicides must be specific to water molds and work best before infection."],
+    "sources": [{"title": "Late blight of tomato and potato (University of Minnesota Extension)", "url": "https://extension.umn.edu/disease-management/late-blight"}]
+  },
+  "squash_powdery_mildew": {
+    "summary": "A fungal disease seen as white powdery patches. It is worse on crowded, shaded or over-fertilised plants.",
+    "steps": ["Remove infected leaves if you catch it early.", "Space plants widely and control weeds so air can move.", "Avoid too much nitrogen fertiliser.", "Choose a resistant variety next season."],
+    "sources": [{"title": "Powdery mildew of cucurbits (University of Minnesota Extension)", "url": "https://extension.umn.edu/disease-management/powdery-mildew-cucurbits"}, {"title": "Powdery mildew in flowers and vining vegetables (University of Minnesota Extension)", "url": "https://extension.umn.edu/yard-and-garden-news/powdery-mildew-flowers-and-vining-vegetables"}]
+  },
+  "tomato_early_blight": {
+    "summary": "A fungal disease that splashes up from the soil onto the lower leaves first.",
+    "steps": ["Remove infected lower leaves, but never more than a third of the plant's leaves.", "Mulch the soil to stop spores splashing up.", "Water at the base, and stake plants so leaves dry quickly.", "Rotate out of tomato and related crops for at least two years."],
+    "sources": [{"title": "Early blight in tomato and potato (University of Minnesota Extension)", "url": "https://extension.umn.edu/disease-management/early-blight-tomato-and-potato"}, {"title": "Tomato leaf spot diseases (University of Minnesota Extension)", "url": "https://extension.umn.edu/plant-diseases/tomato-leaf-spot-diseases"}]
+  },
+  "tomato_septoria": {
+    "summary": "A fungal disease that causes many small dark spots with tan centres, usually on the lower leaves as fruit sets.",
+    "steps": ["Remove infected leaves early, up to a third of the plant's leaves.", "Water at the base in the morning, and space or stake plants for airflow.", "Mulch the soil to reduce splashing.", "Wait two years before growing tomato or pepper in the same place."],
+    "sources": [{"title": "Tomato leaf spot diseases (University of Minnesota Extension)", "url": "https://extension.umn.edu/plant-diseases/tomato-leaf-spot-diseases"}]
+  },
+  "tomato_bacterial_spot": {
+    "summary": "A bacterial disease that usually arrives on infected seed or transplants. Infected plants cannot be cured.",
+    "steps": ["Remove transplants that show symptoms.", "Avoid overhead watering, and do not handle plants while they are wet.", "Bury or remove crop debris at the end of the season, and rotate away from tomato and pepper for at least a year.", "Next season, use certified disease-free seed. Do not rely on copper alone, because resistance to it is well documented."],
+    "sources": [{"title": "Bacterial spot of tomato and pepper (University of Minnesota Extension)", "url": "https://extension.umn.edu/disease-management/bacterial-spot-tomato-and-pepper"}]
+  },
+  "tomato_late_blight": {
+    "summary": "A fast-spreading water mold. Act quickly, and get the diagnosis confirmed locally.",
+    "steps": ["Remove and destroy infected plants. In a home garden, put infected fruit in the trash.", "Remove volunteer tomato and potato plants.", "Fungicides must be specific to water molds and work best before infection."],
+    "sources": [{"title": "Late blight of tomato and potato (University of Minnesota Extension)", "url": "https://extension.umn.edu/disease-management/late-blight"}]
+  },
+  "tomato_mosaic_virus": {
+    "summary": "A virus that spreads by touch, on hands, tools and clothing. There is no cure.",
+    "steps": ["Remove infected plants with their roots and bag them. Do not compost them.", "Wash hands with soap before and while handling plants, especially after using tobacco.", "Disinfect tools by soaking them for one minute in one part germicidal bleach to nine parts water."],
+    "sources": [{"title": "Tomato viruses (University of Minnesota Extension)", "url": "https://extension.umn.edu/disease-management/tomato-viruses"}]
+  },
+  "tomato_yellow_leaf_curl": {
+    "summary": "A virus spread by whiteflies, not by touch or seed.",
+    "steps": ["Remove diseased plants while only a few are affected.", "Protect young plants from whiteflies with fine-mesh row covers.", "Next season, use resistant varieties and whitefly-free transplants."],
+    "sources": [{"title": "Tomato yellow leaf curl (UC Statewide IPM Program)", "url": "https://ipm.ucanr.edu/agriculture/tomato/tomato-yellow-leaf-curl/"}]
+  },
+  "tomato_leaf_mold": {
+    "summary": "A fungal disease driven by humidity, most severe at 85% relative humidity or higher. Common in greenhouses and tunnels.",
+    "steps": ["Lower humidity with venting and fans, and by raising tunnel sides.", "Prune lower leaves and suckers, and space plants for airflow.", "Use drip irrigation, or water early in the day.", "Remove and destroy infected residue. Resistant varieties help, but each covers only some races of the fungus."],
+    "sources": [{"title": "Tomato leaf mold (University of Minnesota Extension)", "url": "https://extension.umn.edu/disease-management/tomato-leaf-mold"}, {"title": "Tomato, leaf mold (UMass Amherst)", "url": "https://ag.umass.edu/vegetable/fact-sheets/tomato-leaf-mold"}]
+  },
+  "grape_black_rot": {
+    "summary": "A fungal disease that survives winter in shrivelled, mummified berries and infected canes.",
+    "steps": ["Remove mummified berries, starting with those still hanging in the canopy.", "Prune out infected canes, and burn or bury the material before spring growth begins.", "Thin leaves and shoots around the fruit so it dries faster.", "If you spray, the key window runs from early bloom to three or four weeks after bloom."],
+    "sources": [{"title": "Grape black rot (Ohio State University Extension)", "url": "https://ohioline.osu.edu/factsheet/plpath-fru-24"}, {"title": "Grape disease: black rot (Penn State Extension)", "url": "https://extension.psu.edu/grape-disease-black-rot"}]
+  }
+}

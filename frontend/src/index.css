@@ -1,3 +1,14 @@
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
+
+@layer base {
+  body { @apply bg-gray-100 font-body text-gray-900 antialiased; }
+  h1, h2, h3 { @apply font-heading; text-wrap: balance; }
+  :focus-visible { @apply outline outline-2 outline-offset-2 outline-green-700; }
+}
+
+@layer components {
+  .btn { @apply inline-block rounded-md bg-green-700 px-5 py-2.5 font-medium text-white transition hover:bg-green-800; }
+  .link { @apply text-green-700 underline underline-offset-2 hover:text-green-800; }
+}

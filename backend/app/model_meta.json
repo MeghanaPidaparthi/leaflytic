@@ -1,0 +1,33 @@
+{
+  "labels": [
+    "apple_scab",
+    "apple_healthy",
+    "apple_cedar_rust",
+    "pepper_bacterial_spot",
+    "pepper_healthy",
+    "blueberry_healthy",
+    "cherry_healthy",
+    "corn_gray_leaf_spot",
+    "corn_northern_leaf_blight",
+    "corn_common_rust",
+    "peach_healthy",
+    "potato_early_blight",
+    "potato_late_blight",
+    "raspberry_healthy",
+    "soybean_healthy",
+    "squash_powdery_mildew",
+    "strawberry_healthy",
+    "tomato_early_blight",
+    "tomato_septoria",
+    "tomato_bacterial_spot",
+    "tomato_late_blight",
+    "tomato_mosaic_virus",
+    "tomato_yellow_leaf_curl",
+    "tomato_healthy",
+    "tomato_leaf_mold",
+    "grape_black_rot",
+    "grape_healthy"
+  ],
+  "temperature": 0.9,
+  "threshold": 0.6
+}

@@ -1,0 +1,15 @@
+{
+  "plantdoc_images": 2576,
+  "exact_duplicates_across_train_and_test": 11,
+  "train_images_removed_because_also_in_test": 15,
+  "train_images_removed_for_conflicting_labels": 39,
+  "train_images_removed_as_repeats": 20,
+  "plantvillage_leaf_id_known": 0.721,
+  "images_used": {
+    "plantvillage/test": 1080,
+    "plantvillage/train": 5400,
+    "plantdoc/test": 236,
+    "plantdoc/val": 341,
+    "plantdoc/train": 1925
+  }
+}

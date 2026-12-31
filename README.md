@@ -17,14 +17,6 @@ The app answers only at 60% confidence or more. On the field test photos it answ
 
 ![Confusion matrix](results/confusion_matrix.png)
 
-## What I'd point out in review
-
-- **Leaked test data.** PlantDoc ships 11 identical photos in both its training and test folders, several with different labels. I removed 74 training photos: 15 that matched a test photo, 39 with conflicting labels, 20 repeats.
-- **Leaf-level splits.** PlantVillage has several photos of each leaf. I split by leaf ID so one leaf is never on both sides. IDs exist for 72% of the photos, so lab accuracy may still be slightly high.
-- **The final model was chosen on validation data only.** E3 beat E4 there by one photo (70.1% vs 69.8%), which is a tie. E4 scored higher on the test set, but switching because of that would be choosing with the test set. More validation data would settle it.
-- **Augmentation gains are uncertain.** E2 beat E1 by 14 points on the test photos but only 1 point on the validation photos.
-- **Temperature scaling did not help.** Fitted on validation data, it moved calibration error on the test photos from 4.6% to 7.5%. The abstain threshold is what makes the answers more reliable.
-
 ## Limitations
 
 - 236 test photos over 27 classes is 4 to 12 per class, so per-class scores are rough. The weakest are tomato mosaic virus (1 of 10 correct), healthy pepper (2 of 8) and potato late blight (2 of 8).

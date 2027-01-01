@@ -2,7 +2,7 @@
 
 Upload a leaf photo and get a likely disease, a confidence score, and cited care advice. When the model is unsure, it says so instead of guessing.
 
-**Try it: [leaflytic.onrender.com](https://leaflytic.onrender.com/)** (the first visit can take about a minute while the server wakes up)
+**Try it: [leaflytic.onrender.com](https://leaflytic.onrender.com/)** 
 
 ## The finding
 

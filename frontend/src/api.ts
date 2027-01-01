@@ -1,6 +1,9 @@
 export type Prediction = { class_id: string; label: string; crop: string; condition: string; healthy: boolean; probability: number }
-export type Advice = { summary: string; steps: string[]; sources: { title: string; url: string }[] }
-export type Result = { abstained: boolean; threshold: number; predictions: Prediction[]; advice: Advice | null }
+export type Source = { title: string; url: string }
+export type WeatherNote = { likes: 'wet' | 'humid' | 'dry'; temp_c: [number, number] | null; note: string }
+export type Advice = { summary: string; steps: string[]; weather?: WeatherNote; sources: Source[] }
+export type Companions = { good: { plant: string; why: string }[]; avoid: { plant: string; why: string }[]; myth?: string; sources: Source[] }
+export type Result = { abstained: boolean; threshold: number; predictions: Prediction[]; advice: Advice | null; companions: Companions | null }
 
 const BASE = import.meta.env.VITE_API_URL ?? ''
 const MAX_SIDE = 1280

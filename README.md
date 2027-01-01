@@ -19,6 +19,11 @@ The app answers only at 60% confidence or more. On the field test photos it answ
 
 ![Confusion matrix](results/confusion_matrix.png)
 
+## Weather and companion plants
+
+- **Weather:** after a diagnosis, you can enter a town to see which of the next three days suit the disease. It is a simple rule based on rain, humidity and temperature, not a prediction, and it never changes the diagnosis.
+- **Companion plants:** only pairings that a university source supports with research or a clear reason, for 6 of the 13 crops. Most popular pairings have little evidence, so they are left out. They mostly help with insects, not leaf diseases.
+
 ## Limitations
 
 - 236 test photos over 27 classes is 4 to 12 per class, so per-class scores are rough. The weakest are tomato mosaic virus (1 of 10 correct), healthy pepper (2 of 8) and potato late blight (2 of 8).
@@ -71,4 +76,6 @@ python ml/nonleaf_check.py
 - [PlantVillage](https://github.com/spMohanty/PlantVillage-Dataset), CC BY-SA 3.0. The site's sample photos come from here.
 - [PlantDoc](https://github.com/pratikkayal/PlantDoc-Dataset), CC BY 4.0. Its photos were collected from the web and some carry copyright marks, so none are republished here.
 
-Future work: weather-aware care, companion planting, and more plants.
+- Forecasts come from [Open-Meteo](https://open-meteo.com/), CC BY 4.0, free for non-commercial use. The visitor's browser asks for them directly, so there is no API key.
+
+Future work: more field photos, rejecting photos that are not leaves, and more plants.

@@ -19,7 +19,8 @@ if origins := os.getenv("ALLOWED_ORIGINS"):  # only needed when the frontend is 
     app.add_middleware(CORSMiddleware, allow_origins=origins.split(","), allow_methods=["*"])
 
 predictor = Predictor()
-advice = json.loads((HERE / "advice.json").read_text())
+advice = json.loads((HERE / "advice.json").read_text(encoding="utf-8"))
+companions = json.loads((HERE / "companions.json").read_text(encoding="utf-8"))
 with open(REPO / "data" / "class_map.csv") as f:
     classes = {r["unified_name"]: {
         "class_id": r["unified_name"], "crop": r["crop"], "condition": r["condition"],
@@ -67,6 +68,7 @@ def predict(file: UploadFile = File(...)):
     result["predictions"] = [{**classes[p["class_id"]], "probability": p["probability"]} for p in result["predictions"]]
     # No diagnosis means no treatment advice either. Healthy leaves have none to give.
     result["advice"] = None if result["abstained"] else advice.get(top)
+    result["companions"] = None if result["abstained"] else companions.get(classes[top]["crop"])
     return result
 
 

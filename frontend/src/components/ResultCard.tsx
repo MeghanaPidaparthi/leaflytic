@@ -1,8 +1,14 @@
 import { Link } from 'react-router-dom'
 import type { Result } from '../api'
+import type { Place } from '../weather'
 import { Bars, pct } from './Bars'
+import CompanionPlants from './CompanionPlants'
+import Sources from './Sources'
+import WeatherPanel from './WeatherPanel'
 
-export default function ResultCard({ result }: { result: Result }) {
+type Props = { result: Result; place: Place | null; onPlace: (p: Place | null) => void }
+
+export default function ResultCard({ result, place, onPlace }: Props) {
   const [top] = result.predictions
   return (
     <div className="space-y-6">
@@ -34,12 +40,13 @@ export default function ResultCard({ result }: { result: Result }) {
           <p>{result.advice.summary}</p>
           <ul className="list-disc space-y-1 pl-5">{result.advice.steps.map((s) => <li key={s}>{s}</li>)}</ul>
           <p className="text-sm text-gray-700">
-            Source: {result.advice.sources.map((s, i) => (
-              <span key={s.url}>{i > 0 && '; '}<a className="link" href={s.url} target="_blank" rel="noreferrer">{s.title}</a></span>
-            ))}. This is US guidance, so check timing and approved products with your local agriculture office.
+            <Sources list={result.advice.sources} /> This is US guidance, so check timing and approved products with your local agriculture office.
           </p>
         </div>
       )}
+
+      {result.advice?.weather && <WeatherPanel note={result.advice.weather} place={place} onPlace={onPlace} />}
+      {result.companions && <CompanionPlants crop={top.crop} data={result.companions} />}
     </div>
   )
 }

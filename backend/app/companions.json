@@ -1,0 +1,135 @@
+{
+  "Tomato": {
+    "good": [
+      {
+        "plant": "Basil or marigolds",
+        "why": "A few studies found fewer thrips, which are tiny sap-sucking insects."
+      }
+    ],
+    "avoid": [
+      {
+        "plant": "Potatoes",
+        "why": "Both catch early blight and late blight, so one can pass them to the other."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Companion planting in home gardens (University of Minnesota Extension)",
+        "url": "https://extension.umn.edu/planting-and-growing-guides/companion-planting-home-gardens"
+      },
+      {
+        "title": "Early blight in tomato and potato (University of Minnesota Extension)",
+        "url": "https://extension.umn.edu/disease-management/early-blight-tomato-and-potato"
+      },
+      {
+        "title": "Late blight (University of Minnesota Extension)",
+        "url": "https://extension.umn.edu/disease-management/late-blight"
+      }
+    ]
+  },
+  "Potato": {
+    "good": [],
+    "avoid": [
+      {
+        "plant": "Tomatoes",
+        "why": "Both catch early blight and late blight, so one can pass them to the other."
+      }
+    ],
+    "myth": "Marigolds are often said to keep potato beetles away. Several studies found they do not.",
+    "sources": [
+      {
+        "title": "Companion planting in home gardens (University of Minnesota Extension)",
+        "url": "https://extension.umn.edu/planting-and-growing-guides/companion-planting-home-gardens"
+      },
+      {
+        "title": "Early blight in tomato and potato (University of Minnesota Extension)",
+        "url": "https://extension.umn.edu/disease-management/early-blight-tomato-and-potato"
+      },
+      {
+        "title": "Late blight (University of Minnesota Extension)",
+        "url": "https://extension.umn.edu/disease-management/late-blight"
+      }
+    ]
+  },
+  "Squash": {
+    "good": [
+      {
+        "plant": "Nasturtiums",
+        "why": "Studies found fewer squash bugs."
+      },
+      {
+        "plant": "Marigolds",
+        "why": "One study found less damage from squash bugs and cucumber beetles."
+      },
+      {
+        "plant": "Sweet alyssum",
+        "why": "Grown with African marigolds in one study, it brought in more insects that eat aphids."
+      }
+    ],
+    "avoid": [],
+    "sources": [
+      {
+        "title": "Companion planting in home gardens (University of Minnesota Extension)",
+        "url": "https://extension.umn.edu/planting-and-growing-guides/companion-planting-home-gardens"
+      }
+    ]
+  },
+  "Corn": {
+    "good": [
+      {
+        "plant": "Buckwheat, cowpea or sunn hemp",
+        "why": "Their flowers bring in insects that attack the corn earworm."
+      },
+      {
+        "plant": "Beans and squash",
+        "why": "Beans climb the corn and add nitrogen to the soil."
+      }
+    ],
+    "avoid": [],
+    "sources": [
+      {
+        "title": "Companion planting in home gardens (University of Minnesota Extension)",
+        "url": "https://extension.umn.edu/planting-and-growing-guides/companion-planting-home-gardens"
+      }
+    ]
+  },
+  "Bell pepper": {
+    "good": [
+      {
+        "plant": "Lettuce, spinach or basil",
+        "why": "They grow early, so they can share the bed before the peppers fill it."
+      }
+    ],
+    "avoid": [
+      {
+        "plant": "Tomatoes",
+        "why": "Both can catch bacterial spot, so one can pass it to the other."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Companion planting in home gardens (University of Minnesota Extension)",
+        "url": "https://extension.umn.edu/planting-and-growing-guides/companion-planting-home-gardens"
+      },
+      {
+        "title": "Bacterial spot of tomato and pepper (University of Minnesota Extension)",
+        "url": "https://extension.umn.edu/disease-management/bacterial-spot-tomato-and-pepper"
+      }
+    ]
+  },
+  "Apple": {
+    "good": [],
+    "avoid": [
+      {
+        "plant": "Junipers and red cedars",
+        "why": "Cedar-apple rust needs both plants to survive. Keep them a few hundred yards apart."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Cedar-apple rust (University of Minnesota Extension)",
+        "url": "https://extension.umn.edu/plant-diseases/cedar-apple-rust"
+      }
+    ]
+  }
+}

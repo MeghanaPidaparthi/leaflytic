@@ -1,6 +1,7 @@
 import { useEffect, useRef, useState, type DragEvent } from 'react'
 import { predict, type Result } from '../api'
 import ResultCard from '../components/ResultCard'
+import type { Place } from '../weather'
 
 const SAMPLES = [1, 2, 3].map((n) => `/samples/${n}.jpg`)
 
@@ -10,6 +11,7 @@ export default function CheckLeaf() {
   const [error, setError] = useState<string | null>(null)
   const [busy, setBusy] = useState(false)
   const [dragging, setDragging] = useState(false)
+  const [place, setPlace] = useState<Place | null>(null) // kept here so a new photo does not ask for the town again
   const latest = useRef(0)
 
   useEffect(() => () => { if (preview) URL.revokeObjectURL(preview) }, [preview])
@@ -75,7 +77,7 @@ export default function CheckLeaf() {
         <section aria-live="polite" aria-label="Result" className="min-w-0 rounded-lg bg-white p-6 md:min-h-96">
           {busy ? <p className="text-gray-700">Checking the photo…</p>
             : error ? <p className="text-red-700">{error}</p>
-            : result ? <ResultCard result={result} />
+            : result ? <ResultCard result={result} place={place} onPlace={setPlace} />
             : <p className="text-gray-700">Your result will show up here.</p>}
         </section>
       </div>

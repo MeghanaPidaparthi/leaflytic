@@ -70,6 +70,15 @@ export default function Method() {
         </div>
       </section>
 
+      <section>
+        <h2 className="mb-3 text-3xl font-semibold">How the weather check works</h2>
+        <p className="max-w-2xl">
+          The weather never changes the diagnosis. It uses a three-day forecast and a simple rule. For most diseases, a day counts as
+          good for spreading if rain is likely (at least a 50% chance and 1 mm) or the air averages 90% humidity, and the temperature
+          passes through the range the disease likes. The temperatures come from the sources listed with each result. The rain cut-off is our own choice.
+        </p>
+      </section>
+
       <section id="plants">
         <h2 className="mb-3 text-3xl font-semibold">Plants and diseases it knows</h2>
         <p className="mb-6 max-w-2xl">

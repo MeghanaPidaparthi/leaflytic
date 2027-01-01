@@ -34,7 +34,9 @@ def test_abstains_below_threshold_and_then_gives_no_advice(monkeypatch, threshol
     fixed = {"abstained": abstained, "threshold": threshold, "predictions": [{"class_id": label, "probability": 0.5}]}
     assert main.predictor.predict(jpeg())["abstained"] is abstained
     monkeypatch.setattr(main.predictor, "predict", lambda data: dict(fixed))
-    assert (post(jpeg()).json()["advice"] is None) is abstained
+    body = post(jpeg()).json()
+    assert (body["advice"] is None) is abstained
+    assert (body["companions"] is None) is abstained
 
 
 @pytest.mark.parametrize("data,status", [
@@ -66,6 +68,23 @@ def test_every_disease_has_cited_advice():
     diseases = {k for k, c in main.classes.items() if not c["healthy"]}
     assert diseases == set(main.advice)
     assert all(a["steps"] and all(s["url"].startswith("https://") for s in a["sources"]) for a in main.advice.values())
+
+
+def test_weather_notes_are_complete():
+    for key, a in main.advice.items():
+        if "virus" in main.classes[key]["condition"].lower():
+            assert "weather" not in a  # spread by touch or insects, not by rain
+            continue
+        w = a["weather"]
+        assert w["likes"] in {"wet", "humid", "dry"} and w["note"]
+        assert w["temp_c"] is None or w["temp_c"][0] < w["temp_c"][1]
+
+
+def test_companions_name_known_crops_and_cite_sources():
+    assert set(main.companions) <= {c["crop"] for c in main.classes.values()}
+    for c in main.companions.values():
+        assert c["good"] or c["avoid"]
+        assert all(s["url"].startswith("https://") for s in c["sources"])
 
 
 def test_model_labels_match_class_map():

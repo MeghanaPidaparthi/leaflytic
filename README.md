@@ -2,6 +2,8 @@
 
 Upload a leaf photo and get a likely disease, a confidence score, and cited care advice. When the model is unsure, it says so instead of guessing.
 
+**Try it: [leaflytic.onrender.com](https://leaflytic.onrender.com/)** (the first visit can take about a minute while the server wakes up)
+
 ## The finding
 
 Leaf disease models look near perfect on lab photos and then fail outdoors. I trained the same network four ways and scored each on 236 field photos it never saw.

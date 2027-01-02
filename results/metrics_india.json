@@ -432,6 +432,15 @@
           0.92
         ]
       }
+    },
+    "chilli_field": {
+      "accuracy": 0.0,
+      "accuracy_95ci": [
+        0.0,
+        0.0
+      ],
+      "macro_f1": 0.0,
+      "n": 60
     }
   },
   "E5": {
@@ -787,6 +796,15 @@
           0.0
         ]
       }
+    },
+    "chilli_field": {
+      "accuracy": 0.0333,
+      "accuracy_95ci": [
+        0.0,
+        0.0833
+      ],
+      "macro_f1": 0.0645,
+      "n": 60
     }
   },
   "E6": {
@@ -1222,6 +1240,459 @@
           0.92
         ]
       }
+    },
+    "chilli_field": {
+      "accuracy": 0.0167,
+      "accuracy_95ci": [
+        0.0,
+        0.05
+      ],
+      "macro_f1": 0.0328,
+      "n": 60
+    }
+  },
+  "E7": {
+    "india": {
+      "val": {
+        "accuracy": 0.8906,
+        "accuracy_95ci": [
+          0.8698,
+          0.9115
+        ],
+        "macro_f1": 0.9036,
+        "n": 768
+      },
+      "test": {
+        "accuracy": 0.8893,
+        "accuracy_95ci": [
+          0.8657,
+          0.9117
+        ],
+        "macro_f1": 0.9206,
+        "n": 804
+      },
+      "at_60_percent": {
+        "temperature": 0.74,
+        "ece": 0.0467,
+        "answered": 0.925,
+        "right_when_answering": 0.919
+      },
+      "val_sweep": [
+        {
+          "threshold": 0.0,
+          "coverage": 1.0,
+          "accuracy": 0.8906
+        },
+        {
+          "threshold": 0.05,
+          "coverage": 1.0,
+          "accuracy": 0.8906
+        },
+        {
+          "threshold": 0.1,
+          "coverage": 1.0,
+          "accuracy": 0.8906
+        },
+        {
+          "threshold": 0.15,
+          "coverage": 1.0,
+          "accuracy": 0.8906
+        },
+        {
+          "threshold": 0.2,
+          "coverage": 1.0,
+          "accuracy": 0.8906
+        },
+        {
+          "threshold": 0.25,
+          "coverage": 0.9987,
+          "accuracy": 0.8918
+        },
+        {
+          "threshold": 0.3,
+          "coverage": 0.9961,
+          "accuracy": 0.8941
+        },
+        {
+          "threshold": 0.35,
+          "coverage": 0.9948,
+          "accuracy": 0.894
+        },
+        {
+          "threshold": 0.4,
+          "coverage": 0.9883,
+          "accuracy": 0.8972
+        },
+        {
+          "threshold": 0.45,
+          "coverage": 0.9818,
+          "accuracy": 0.9005
+        },
+        {
+          "threshold": 0.5,
+          "coverage": 0.9701,
+          "accuracy": 0.9047
+        },
+        {
+          "threshold": 0.55,
+          "coverage": 0.9518,
+          "accuracy": 0.9097
+        },
+        {
+          "threshold": 0.6,
+          "coverage": 0.9336,
+          "accuracy": 0.9163
+        },
+        {
+          "threshold": 0.65,
+          "coverage": 0.9102,
+          "accuracy": 0.9227
+        },
+        {
+          "threshold": 0.7,
+          "coverage": 0.8893,
+          "accuracy": 0.9297
+        },
+        {
+          "threshold": 0.75,
+          "coverage": 0.8607,
+          "accuracy": 0.9349
+        },
+        {
+          "threshold": 0.8,
+          "coverage": 0.8333,
+          "accuracy": 0.9453
+        },
+        {
+          "threshold": 0.85,
+          "coverage": 0.793,
+          "accuracy": 0.9491
+        },
+        {
+          "threshold": 0.9,
+          "coverage": 0.7266,
+          "accuracy": 0.9606
+        },
+        {
+          "threshold": 0.95,
+          "coverage": 0.612,
+          "accuracy": 0.9745
+        }
+      ],
+      "recall": {
+        "tomato_septoria": [
+          176,
+          0.78
+        ],
+        "tomato_healthy": [
+          130,
+          0.98
+        ],
+        "tomato_verticillium_wilt": [
+          79,
+          0.8
+        ],
+        "chilli_healthy": [
+          19,
+          1.0
+        ],
+        "chilli_bacterial_spot": [
+          24,
+          1.0
+        ],
+        "chilli_cercospora": [
+          28,
+          0.96
+        ],
+        "chilli_leaf_curl": [
+          42,
+          1.0
+        ],
+        "chilli_nutrient_deficiency": [
+          10,
+          1.0
+        ],
+        "chilli_white_spot": [
+          16,
+          1.0
+        ],
+        "papaya_healthy": [
+          34,
+          0.91
+        ],
+        "papaya_anthracnose": [
+          54,
+          0.96
+        ],
+        "papaya_bacterial_spot": [
+          54,
+          0.85
+        ],
+        "papaya_leaf_curl": [
+          56,
+          0.73
+        ],
+        "papaya_ring_spot": [
+          82,
+          0.95
+        ]
+      }
+    },
+    "india_tomato_known_to_all": {
+      "accuracy": 0.8693,
+      "accuracy_95ci": [
+        0.8301,
+        0.9052
+      ],
+      "macro_f1": 0.9356,
+      "n": 306
+    },
+    "plantdoc": {
+      "val": {
+        "accuracy": 0.6716,
+        "accuracy_95ci": [
+          0.6188,
+          0.7214
+        ],
+        "macro_f1": 0.648,
+        "n": 341
+      },
+      "test": {
+        "accuracy": 0.6568,
+        "accuracy_95ci": [
+          0.5975,
+          0.7119
+        ],
+        "macro_f1": 0.6499,
+        "n": 236
+      },
+      "at_60_percent": {
+        "temperature": 0.87,
+        "ece": 0.05,
+        "answered": 0.593,
+        "right_when_answering": 0.829
+      },
+      "val_sweep": [
+        {
+          "threshold": 0.0,
+          "coverage": 1.0,
+          "accuracy": 0.6716
+        },
+        {
+          "threshold": 0.05,
+          "coverage": 1.0,
+          "accuracy": 0.6716
+        },
+        {
+          "threshold": 0.1,
+          "coverage": 1.0,
+          "accuracy": 0.6716
+        },
+        {
+          "threshold": 0.15,
+          "coverage": 0.9971,
+          "accuracy": 0.6706
+        },
+        {
+          "threshold": 0.2,
+          "coverage": 0.9883,
+          "accuracy": 0.6736
+        },
+        {
+          "threshold": 0.25,
+          "coverage": 0.956,
+          "accuracy": 0.6933
+        },
+        {
+          "threshold": 0.3,
+          "coverage": 0.9208,
+          "accuracy": 0.7166
+        },
+        {
+          "threshold": 0.35,
+          "coverage": 0.868,
+          "accuracy": 0.7466
+        },
+        {
+          "threshold": 0.4,
+          "coverage": 0.8328,
+          "accuracy": 0.7676
+        },
+        {
+          "threshold": 0.45,
+          "coverage": 0.7947,
+          "accuracy": 0.7786
+        },
+        {
+          "threshold": 0.5,
+          "coverage": 0.7537,
+          "accuracy": 0.7899
+        },
+        {
+          "threshold": 0.55,
+          "coverage": 0.7009,
+          "accuracy": 0.8201
+        },
+        {
+          "threshold": 0.6,
+          "coverage": 0.6686,
+          "accuracy": 0.8246
+        },
+        {
+          "threshold": 0.65,
+          "coverage": 0.6481,
+          "accuracy": 0.8326
+        },
+        {
+          "threshold": 0.7,
+          "coverage": 0.6188,
+          "accuracy": 0.8436
+        },
+        {
+          "threshold": 0.75,
+          "coverage": 0.5718,
+          "accuracy": 0.8564
+        },
+        {
+          "threshold": 0.8,
+          "coverage": 0.5132,
+          "accuracy": 0.8629
+        },
+        {
+          "threshold": 0.85,
+          "coverage": 0.4399,
+          "accuracy": 0.86
+        },
+        {
+          "threshold": 0.9,
+          "coverage": 0.3431,
+          "accuracy": 0.906
+        },
+        {
+          "threshold": 0.95,
+          "coverage": 0.2199,
+          "accuracy": 0.9333
+        }
+      ],
+      "recall": {
+        "apple_scab": [
+          10,
+          0.7
+        ],
+        "apple_healthy": [
+          9,
+          0.78
+        ],
+        "apple_cedar_rust": [
+          10,
+          0.8
+        ],
+        "pepper_bacterial_spot": [
+          9,
+          0.22
+        ],
+        "pepper_healthy": [
+          8,
+          0.38
+        ],
+        "blueberry_healthy": [
+          11,
+          0.73
+        ],
+        "cherry_healthy": [
+          10,
+          0.8
+        ],
+        "corn_gray_leaf_spot": [
+          4,
+          0.25
+        ],
+        "corn_northern_leaf_blight": [
+          12,
+          0.58
+        ],
+        "corn_common_rust": [
+          10,
+          0.9
+        ],
+        "peach_healthy": [
+          9,
+          0.78
+        ],
+        "potato_early_blight": [
+          8,
+          0.62
+        ],
+        "potato_late_blight": [
+          8,
+          0.38
+        ],
+        "raspberry_healthy": [
+          7,
+          1.0
+        ],
+        "soybean_healthy": [
+          8,
+          0.5
+        ],
+        "squash_powdery_mildew": [
+          6,
+          0.83
+        ],
+        "strawberry_healthy": [
+          8,
+          1.0
+        ],
+        "tomato_early_blight": [
+          9,
+          0.56
+        ],
+        "tomato_septoria": [
+          11,
+          0.91
+        ],
+        "tomato_bacterial_spot": [
+          9,
+          0.22
+        ],
+        "tomato_late_blight": [
+          10,
+          0.6
+        ],
+        "tomato_mosaic_virus": [
+          10,
+          0.1
+        ],
+        "tomato_yellow_leaf_curl": [
+          6,
+          0.67
+        ],
+        "tomato_healthy": [
+          8,
+          0.62
+        ],
+        "tomato_leaf_mold": [
+          6,
+          0.67
+        ],
+        "grape_black_rot": [
+          8,
+          1.0
+        ],
+        "grape_healthy": [
+          12,
+          0.92
+        ]
+      }
+    },
+    "chilli_field": {
+      "accuracy": 1.0,
+      "accuracy_95ci": [
+        1.0,
+        1.0
+      ],
+      "macro_f1": 1.0,
+      "n": 60
     }
   }
 }

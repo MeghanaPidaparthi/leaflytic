@@ -1,7 +1,8 @@
 import { useEffect, useRef, useState, type DragEvent } from 'react'
 import { predict, type Result } from '../api'
+import MyGarden from '../components/MyGarden'
 import ResultCard from '../components/ResultCard'
-import type { Place } from '../weather'
+import { loadSaved, save, type Saved } from '../garden'
 
 const SAMPLES = [1, 2, 3].map((n) => `/samples/${n}.jpg`)
 
@@ -11,10 +12,15 @@ export default function CheckLeaf() {
   const [error, setError] = useState<string | null>(null)
   const [busy, setBusy] = useState(false)
   const [dragging, setDragging] = useState(false)
-  const [place, setPlace] = useState<Place | null>(null) // kept here so a new photo does not ask for the town again
+  const [saved, setSaved] = useState(loadSaved)
   const latest = useRef(0)
 
   useEffect(() => () => { if (preview) URL.revokeObjectURL(preview) }, [preview])
+
+  function update(next: Saved) {
+    setSaved(next)
+    save(next)
+  }
 
   async function check(file: File) {
     const id = ++latest.current // ignore answers for a photo that was since replaced
@@ -53,6 +59,8 @@ export default function CheckLeaf() {
       <h1 className="text-4xl font-semibold text-green-700 md:text-5xl">What’s wrong with this leaf?</h1>
       <p className="mb-8 mt-3 max-w-2xl text-lg text-gray-700">Use one leaf, in daylight and in focus, filling most of the photo.</p>
 
+      <MyGarden saved={saved} onSave={update} />
+
       <div className="grid items-start gap-6 md:grid-cols-2">
         <section aria-label="Photo" className="min-w-0">
           <label onDrop={onDrop} onDragOver={(e) => { e.preventDefault(); setDragging(true) }} onDragLeave={() => setDragging(false)}
@@ -77,7 +85,7 @@ export default function CheckLeaf() {
         <section aria-live="polite" aria-label="Result" className="min-w-0 rounded-lg bg-white p-6 md:min-h-96">
           {busy ? <p className="text-gray-700">Checking the photo…</p>
             : error ? <p className="text-red-700">{error}</p>
-            : result ? <ResultCard result={result} place={place} onPlace={setPlace} />
+            : result ? <ResultCard result={result} garden={saved.garden} place={saved.town} onPlace={(town) => update({ ...saved, town })} />
             : <p className="text-gray-700">Your result will show up here.</p>}
         </section>
       </div>

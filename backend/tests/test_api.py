@@ -70,6 +70,13 @@ def test_every_disease_has_cited_advice():
     assert all(a["steps"] and all(s["url"].startswith("https://") for s in a["sources"]) for a in main.advice.values())
 
 
+def test_home_tips_leave_out_farm_talk():
+    for a in main.advice.values():
+        assert a["farm"]
+        home = " ".join([a["summary"], *a["steps"], a.get("ground", "")]).lower()
+        assert not any(w in home for w in ("fungicide", "hybrid", "tillage", "field", "yield", "drip irrigation"))
+
+
 def test_weather_notes_are_complete():
     for key, a in main.advice.items():
         if "virus" in main.classes[key]["condition"].lower():

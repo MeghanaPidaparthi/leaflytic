@@ -79,6 +79,15 @@ export default function Method() {
         </p>
       </section>
 
+      <section>
+        <h2 className="mb-3 text-3xl font-semibold">How tips fit your garden</h2>
+        <p className="max-w-2xl">
+          Your answers change the tips, never the diagnosis. Balconies, terraces and home gardens get small-garden steps, and farms get
+          the field advice. Pots get cleaning and watering tips instead of crop rotation. Answers stay on your device, and only your town goes
+          to the weather service.
+        </p>
+      </section>
+
       <section id="plants">
         <h2 className="mb-3 text-3xl font-semibold">Plants and diseases it knows</h2>
         <p className="mb-6 max-w-2xl">

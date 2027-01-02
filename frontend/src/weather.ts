@@ -3,6 +3,8 @@ import type { WeatherNote } from './api'
 export type Place = { id: number; name: string; admin1?: string; country?: string; latitude: number; longitude: number }
 export type Day = { date: string; min: number; max: number; rainChance: number; rainMm: number; humidity: number }
 
+export const fullName = (p: Place) => [p.name, p.admin1, p.country].filter(Boolean).join(', ')
+
 async function getJson(url: string) {
   let res: Response
   try {

@@ -19,7 +19,9 @@ The app answers only at 60% confidence or more. On the field test photos it answ
 
 ![Confusion matrix](results/confusion_matrix.png)
 
-## Weather and companion plants
+## Tips that fit the garden
+
+- **My garden:** say whether you grow on a balcony, terrace, home garden or farm, in pots or soil, and how much sun you get. The care steps change to match. The diagnosis does not. Answers are saved in the browser, so there is no account.
 
 - **Weather:** after a diagnosis, you can enter a town to see which of the next three days suit the disease. It is a simple rule based on rain, humidity and temperature, not a prediction, and it never changes the diagnosis.
 - **Companion plants:** only pairings that a university source supports with research or a clear reason, for 6 of the 13 crops. Most popular pairings have little evidence, so they are left out. They mostly help with insects, not leaf diseases.
@@ -30,7 +32,7 @@ The app answers only at 60% confidence or more. On the field test photos it answ
 - It has no "healthy" class for corn, potato or squash, so it can never call those leaves healthy.
 - It is weak on plain-background lab photos, because the final model never trained on them.
 - It stayed silent on 15 of 16 non-leaf photos, but called a cup of coffee a healthy blueberry leaf at 75% confidence.
-- Care advice comes from US university sources and the Crop Protection Network. It is not a substitute for expert diagnosis.
+- Care advice comes mostly from US university sources and the Crop Protection Network, rewritten for home gardens. It is not specific to India. It is not a substitute for expert diagnosis.
 
 ## How it works
 

@@ -1,7 +1,7 @@
 export type Prediction = { class_id: string; label: string; crop: string; condition: string; healthy: boolean; probability: number }
 export type Source = { title: string; url: string }
 export type WeatherNote = { likes: 'wet' | 'humid' | 'dry'; temp_c: [number, number] | null; note: string }
-export type Advice = { summary: string; steps: string[]; weather?: WeatherNote; sources: Source[] }
+export type Advice = { summary: string; steps: string[]; farm: string[]; ground?: string; clean_pots?: boolean; weather?: WeatherNote; sources: Source[] }
 export type Companions = { good: { plant: string; why: string }[]; avoid: { plant: string; why: string }[]; myth?: string; sources: Source[] }
 export type Result = { abstained: boolean; threshold: number; predictions: Prediction[]; advice: Advice | null; companions: Companions | null }
 

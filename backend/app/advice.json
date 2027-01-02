@@ -1,101 +1,132 @@
 {
   "apple_scab": {
     "summary": "A fungal disease that needs wet leaves to infect. It survives winter in fallen leaves.",
-    "steps": ["Rake up and destroy fallen leaves, or chop them with a mulching mower.", "Prune to open the canopy so leaves dry quickly.", "Fungicides only protect healthy tissue. Once spots are visible in the tree they will not control the disease, so plan for next spring.", "When replanting, choose a scab-resistant or immune variety."],
+    "steps": ["Pick up and destroy fallen leaves, because the fungus survives in them.", "Prune the tree so air moves through it and leaves dry quickly.", "When you plant a new tree, choose a scab-resistant variety."],
+    "farm": ["Rake up and destroy fallen leaves, or chop them with a mulching mower.", "Prune to open the canopy so leaves dry quickly.", "Fungicides only protect healthy tissue. Once spots are visible in the tree they will not control the disease, so plan for next spring.", "When replanting, choose a scab-resistant or immune variety."],
     "weather": {"likes": "wet", "temp_c": null, "note": "Scab needs wet leaves to infect, and rain splashes it around the tree."},
     "sources": [{"title": "Apple scab of apples and crabapples (University of Minnesota Extension)", "url": "https://extension.umn.edu/plant-diseases/apple-scab"}]
   },
   "apple_cedar_rust": {
     "summary": "A fungal rust that moves between apples and junipers or red cedars.",
-    "steps": ["Check nearby junipers and red cedars in late winter and prune out brown, woody galls before they turn orange and gelatinous.", "Avoid planting junipers or red cedars within a few hundred yards of apples. This reduces the disease but does not eliminate it.", "When replanting, choose an apple variety with rust resistance."],
+    "steps": ["Look for junipers or red cedars nearby. In late winter, prune out any brown, woody lumps on them.", "Do not plant junipers close to an apple tree.", "When you plant a new tree, choose a variety that resists rust."],
+    "farm": ["Check nearby junipers and red cedars in late winter and prune out brown, woody galls before they turn orange and gelatinous.", "Avoid planting junipers or red cedars within a few hundred yards of apples. This reduces the disease but does not eliminate it.", "When replanting, choose an apple variety with rust resistance."],
     "weather": {"likes": "wet", "temp_c": null, "note": "In spring, rain makes the galls on nearby junipers release spores, and wet apple leaves let them in. Later in the year this matters much less."},
     "sources": [{"title": "Cedar-apple rust and related rust diseases (University of Minnesota Extension)", "url": "https://extension.umn.edu/plant-diseases/cedar-apple-rust"}]
   },
   "pepper_bacterial_spot": {
     "summary": "A bacterial disease that usually arrives on infected seed or transplants. Infected plants cannot be cured.",
-    "steps": ["Remove transplants that show symptoms.", "Avoid overhead watering, and do not handle plants while they are wet.", "Bury or remove the plants at the end of the season. In a garden, wait three to four years before growing tomato, pepper, potato or eggplant there again.", "Next season, use certified disease-free seed or a resistant pepper variety. Do not rely on copper alone, because resistance to it is well documented."],
+    "steps": ["Remove young plants that show spots.", "Water the soil, not the leaves, and do not touch plants while they are wet.", "At the end of the season, remove the whole plant.", "Next time, start with healthy seed from a trusted seller or a resistant variety."],
+    "ground": "Wait three to four years before growing tomato, pepper, potato or brinjal in the same spot.",
+    "clean_pots": true,
+    "farm": ["Remove transplants that show symptoms.", "Avoid overhead watering, and do not handle plants while they are wet.", "Bury or remove the plants at the end of the season. In a garden, wait three to four years before growing tomato, pepper, potato or eggplant there again.", "Next season, use certified disease-free seed or a resistant pepper variety. Do not rely on copper alone, because resistance to it is well documented."],
     "weather": {"likes": "wet", "temp_c": [24, 30], "note": "Warm, wet weather spreads it. Do not touch or prune plants while they are wet."},
     "sources": [{"title": "Bacterial spot of tomato and pepper (University of Minnesota Extension)", "url": "https://extension.umn.edu/disease-management/bacterial-spot-tomato-and-pepper"}]
   },
   "corn_gray_leaf_spot": {
-    "summary": "A fungal disease that survives in corn debris on the soil surface, so it is worse where corn follows corn.",
-    "steps": ["Rotate away from corn, and use tillage where it suits your soil.", "Choose a resistant hybrid next season.", "Fungicide usually pays off only on susceptible hybrids with high yield potential in long humid spells. Scout before deciding."],
+    "summary": "A fungal disease that survives on old corn leaves and stalks, so it is worse where corn is grown again and again.",
+    "steps": ["After harvest, clear away the old leaves and stalks, because the fungus survives on them.", "Next season, choose a resistant variety."],
+    "ground": "Do not grow corn in the same spot next season.",
+    "farm": ["Rotate away from corn, and use tillage where it suits your soil.", "Choose a resistant hybrid next season.", "Fungicide usually pays off only on susceptible hybrids with high yield potential in long humid spells. Scout before deciding."],
     "weather": {"likes": "wet", "temp_c": [27, 32], "note": "It needs long spells of warm, very humid or wet weather."},
     "sources": [{"title": "Gray leaf spot on corn (University of Minnesota Extension)", "url": "https://extension.umn.edu/corn-pest-management/gray-leaf-spot-corn"}, {"title": "Gray leaf spot of corn (Crop Protection Network)", "url": "https://cropprotectionnetwork.org/encyclopedia/gray-leaf-spot-of-corn"}]
   },
   "corn_northern_leaf_blight": {
-    "summary": "A fungal disease that overwinters on corn residue. Spores can also blow in from other fields.",
-    "steps": ["Plant hybrids rated resistant to northern corn leaf blight.", "Rotate crops and manage residue to lower the amount of fungus in the field.", "If fungicide is justified, applications around tasseling and silking have performed best in trials."],
+    "summary": "A fungal disease that survives on old corn leaves and stalks. Its spores can also blow in from other plants.",
+    "steps": ["After harvest, clear away the old leaves and stalks, because the fungus survives on them.", "Next season, choose a resistant variety."],
+    "ground": "Do not grow corn in the same spot next season.",
+    "farm": ["Plant hybrids rated resistant to northern corn leaf blight.", "Rotate crops and manage residue to lower the amount of fungus in the field.", "If fungicide is justified, applications around tasseling and silking have performed best in trials."],
     "weather": {"likes": "wet", "temp_c": [18, 27], "note": "Leaves need to stay wet for about six hours for it to infect."},
     "sources": [{"title": "Northern corn leaf blight (University of Minnesota Extension)", "url": "https://extension.umn.edu/corn-pest-management/northern-corn-leaf-blight"}, {"title": "An overview of northern corn leaf blight (Crop Protection Network)", "url": "https://cropprotectionnetwork.org/publications/an-overview-of-northern-corn-leaf-blight"}]
   },
   "corn_common_rust": {
-    "summary": "A fungal rust favoured by long cool, wet spells. It rarely reduces yield in commercial hybrids.",
-    "steps": ["Most field corn hybrids are resistant enough that fungicide is unnecessary.", "Watch sweet corn and seed corn more closely, because they can be susceptible.", "Rule out southern rust, whose pustules sit mostly on the upper leaf surface and which is more likely to need treatment."],
+    "summary": "A fungal rust that likes long cool, wet spells. It rarely does serious harm.",
+    "steps": ["It is usually mild, so most plants need no treatment.", "Keep an eye on sweet corn, which can be hit harder."],
+    "farm": ["Most field corn hybrids are resistant enough that fungicide is unnecessary.", "Watch sweet corn and seed corn more closely, because they can be susceptible.", "Rule out southern rust, whose pustules sit mostly on the upper leaf surface and which is more likely to need treatment."],
     "weather": {"likes": "wet", "temp_c": [16, 24], "note": "It likes cool weather and heavy dew. Heat above about 27°C slows it down."},
     "sources": [{"title": "Common rust on corn (University of Minnesota Extension)", "url": "https://extension.umn.edu/corn-pest-management/common-rust-corn"}, {"title": "An overview of southern rust (Crop Protection Network)", "url": "https://cropprotectionnetwork.org/publications/an-overview-of-southern-rust"}]
   },
   "potato_early_blight": {
     "summary": "A fungal disease that survives in infected plant debris and affects both potato and tomato.",
-    "steps": ["Keep foliage dry. Use drip irrigation instead of overhead watering.", "Remove or bury infected plants at the end of the season.", "Rotate out of potato, tomato and related crops for at least two years."],
+    "steps": ["Water the soil, not the leaves.", "At the end of the season, remove the infected plants."],
+    "ground": "Wait at least two years before growing potato or tomato in the same spot.",
+    "clean_pots": true,
+    "farm": ["Keep foliage dry. Use drip irrigation instead of overhead watering.", "Remove or bury infected plants at the end of the season.", "Rotate out of potato, tomato and related crops for at least two years."],
     "weather": {"likes": "wet", "temp_c": [15, 30], "note": "Rain splashes it up from the soil. Do not work among plants while they are wet."},
     "sources": [{"title": "Early blight in tomato and potato (University of Minnesota Extension)", "url": "https://extension.umn.edu/disease-management/early-blight-tomato-and-potato"}]
   },
   "potato_late_blight": {
     "summary": "A fast-spreading water mold. Act quickly, and get the diagnosis confirmed locally.",
-    "steps": ["If only a few plants are infected, remove and destroy them so it does not spread through the field.", "Destroy potato cull piles before the season starts, and pull up potatoes that sprouted by themselves, because infected tubers carry it over.", "The source does not recommend spraying in home gardens. On farms, fungicides must be specific to water molds and work best before infection."],
+    "steps": ["Remove and destroy infected plants now, before it spreads.", "Check nearby potato and tomato plants every day while the weather is cool and damp.", "Pull up potatoes that sprouted by themselves, because infected tubers carry it over.", "Do not reach for a spray. The source does not recommend spraying for this in home gardens."],
+    "farm": ["If only a few plants are infected, remove and destroy them so it does not spread through the field.", "Destroy potato cull piles before the season starts, and pull up potatoes that sprouted by themselves, because infected tubers carry it over.", "The source does not recommend spraying in home gardens. On farms, fungicides must be specific to water molds and work best before infection."],
     "weather": {"likes": "wet", "temp_c": [16, 21], "note": "Cool, damp weather lets it spread very fast, so check plants daily. Long hot, dry spells can stop it."},
     "sources": [{"title": "Late blight of tomato and potato (University of Minnesota Extension)", "url": "https://extension.umn.edu/disease-management/late-blight"}]
   },
   "squash_powdery_mildew": {
     "summary": "A fungal disease seen as white powdery patches. It is worse on crowded, shaded or over-fertilised plants.",
-    "steps": ["Space plants widely and control weeds so air can move.", "Avoid too much nitrogen fertiliser.", "Choose a resistant variety next season."],
+    "steps": ["Give plants space and sun so air can move around the leaves.", "Go easy on nitrogen fertiliser, which makes it worse.", "If it is mild, neem oil can help. Do not spray it when it is hotter than 32°C.", "Next season, choose a resistant variety."],
+    "farm": ["Space plants widely and control weeds so air can move.", "Avoid too much nitrogen fertiliser.", "Choose a resistant variety next season."],
     "weather": {"likes": "dry", "temp_c": null, "note": "Unlike most leaf diseases, this one spreads easily in warm, dry weather."},
-    "sources": [{"title": "Powdery mildew of cucurbits (University of Minnesota Extension)", "url": "https://extension.umn.edu/disease-management/powdery-mildew-cucurbits"}]
+    "sources": [{"title": "Powdery mildew of cucurbits (University of Minnesota Extension)", "url": "https://extension.umn.edu/disease-management/powdery-mildew-cucurbits"}, {"title": "Powdery mildew on vegetables (UC Statewide IPM Program)", "url": "https://ipm.ucanr.edu/home-and-landscape/powdery-mildew-on-vegetables/"}]
   },
   "tomato_early_blight": {
     "summary": "A fungal disease that splashes up from the soil onto the lower leaves first.",
-    "steps": ["Remove infected lower leaves, but never more than a third of the plant's leaves.", "Mulch the soil to stop spores splashing up.", "Water at the base, and stake plants so leaves dry quickly.", "Rotate out of tomato and related crops for at least two years."],
+    "steps": ["Remove infected lower leaves, but never more than a third of the plant's leaves.", "Cover the soil with mulch so water does not splash it onto the leaves.", "Water the soil, not the leaves, and tie plants to a stake so they dry quickly."],
+    "ground": "Wait at least two years before growing tomato or related crops in the same spot.",
+    "clean_pots": true,
+    "farm": ["Remove infected lower leaves, but never more than a third of the plant's leaves.", "Mulch the soil to stop spores splashing up.", "Water at the base, and stake plants so leaves dry quickly.", "Rotate out of tomato and related crops for at least two years."],
     "weather": {"likes": "wet", "temp_c": [15, 30], "note": "Rain splashes it up from the soil. Do not work among plants while they are wet."},
     "sources": [{"title": "Early blight in tomato and potato (University of Minnesota Extension)", "url": "https://extension.umn.edu/disease-management/early-blight-tomato-and-potato"}, {"title": "Tomato leaf spot diseases (University of Minnesota Extension)", "url": "https://extension.umn.edu/plant-diseases/tomato-leaf-spot-diseases"}]
   },
   "tomato_septoria": {
     "summary": "A disease that causes many small brown to black spots, starting on the lowest leaves.",
-    "steps": ["Remove infected leaves early, up to a third of the plant's leaves.", "Water at the base, and space or stake plants for airflow.", "Mulch the soil to reduce splashing.", "Wait two years before growing tomato or pepper in the same place."],
+    "steps": ["Remove infected leaves early, up to a third of the plant's leaves.", "Water the soil, not the leaves.", "Space plants out or tie them to a stake so air can move.", "Cover the soil with mulch to reduce splashing."],
+    "ground": "Wait two years before growing tomato or pepper in the same spot.",
+    "clean_pots": true,
+    "farm": ["Remove infected leaves early, up to a third of the plant's leaves.", "Water at the base, and space or stake plants for airflow.", "Mulch the soil to reduce splashing.", "Wait two years before growing tomato or pepper in the same place."],
     "weather": {"likes": "wet", "temp_c": null, "note": "Rain splashes it from the soil onto lower leaves. Wait until plants are dry before pruning or staking."},
     "sources": [{"title": "Tomato leaf spot diseases (University of Minnesota Extension)", "url": "https://extension.umn.edu/plant-diseases/tomato-leaf-spot-diseases"}]
   },
   "tomato_bacterial_spot": {
     "summary": "A bacterial disease that usually arrives on infected seed or transplants. Infected plants cannot be cured.",
-    "steps": ["Remove transplants that show symptoms.", "Avoid overhead watering, and do not handle plants while they are wet.", "Bury or remove the plants at the end of the season. In a garden, wait three to four years before growing tomato, pepper, potato or eggplant there again.", "Next season, use certified disease-free seed. Do not rely on copper alone, because resistance to it is well documented."],
+    "steps": ["Remove young plants that show spots.", "Water the soil, not the leaves, and do not touch plants while they are wet.", "At the end of the season, remove the whole plant.", "Next time, start with healthy seed from a trusted seller."],
+    "ground": "Wait three to four years before growing tomato, pepper, potato or brinjal in the same spot.",
+    "clean_pots": true,
+    "farm": ["Remove transplants that show symptoms.", "Avoid overhead watering, and do not handle plants while they are wet.", "Bury or remove the plants at the end of the season. In a garden, wait three to four years before growing tomato, pepper, potato or eggplant there again.", "Next season, use certified disease-free seed. Do not rely on copper alone, because resistance to it is well documented."],
     "weather": {"likes": "wet", "temp_c": [24, 30], "note": "Warm, wet weather spreads it. Do not touch or prune plants while they are wet."},
     "sources": [{"title": "Bacterial spot of tomato and pepper (University of Minnesota Extension)", "url": "https://extension.umn.edu/disease-management/bacterial-spot-tomato-and-pepper"}]
   },
   "tomato_late_blight": {
     "summary": "A fast-spreading water mold. Act quickly, and get the diagnosis confirmed locally.",
-    "steps": ["Remove and destroy infected plants so it does not spread.", "Pull up tomato and potato plants that sprouted by themselves.", "Keep leaves dry: water at the base in the morning, and stake plants.", "The source does not recommend spraying in home gardens. On farms, fungicides must be specific to water molds and work best before infection."],
+    "steps": ["Remove and destroy infected plants now, before it spreads.", "Check nearby tomato and potato plants every day while the weather is cool and damp.", "Water the soil in the morning, not the leaves, and tie plants to a stake.", "Do not reach for a spray. The source does not recommend spraying for this in home gardens."],
+    "farm": ["Remove and destroy infected plants so it does not spread.", "Pull up tomato and potato plants that sprouted by themselves.", "Keep leaves dry: water at the base in the morning, and stake plants.", "The source does not recommend spraying in home gardens. On farms, fungicides must be specific to water molds and work best before infection."],
     "weather": {"likes": "wet", "temp_c": [16, 21], "note": "Cool, damp weather lets it spread very fast, so check plants daily. Long hot, dry spells can stop it."},
     "sources": [{"title": "Late blight of tomato and potato (University of Minnesota Extension)", "url": "https://extension.umn.edu/disease-management/late-blight"}]
   },
   "tomato_mosaic_virus": {
     "summary": "A virus that spreads by touch, on hands, tools and clothing. There is no cure.",
-    "steps": ["Remove infected plants with their roots and bag them. Do not compost them.", "Wash hands with soap before and while handling plants, especially after using tobacco.", "Disinfect tools by soaking them for one minute in one part germicidal bleach to nine parts water."],
+    "steps": ["Remove infected plants with their roots and bag them. Do not compost them.", "Wash your hands with soap before and while handling plants, especially after using tobacco.", "Clean your scissors or cutters by soaking them for one minute in one part bleach to nine parts water."],
+    "clean_pots": true,
+    "farm": ["Remove infected plants with their roots and bag them. Do not compost them.", "Wash hands with soap before and while handling plants, especially after using tobacco.", "Disinfect tools by soaking them for one minute in one part germicidal bleach to nine parts water."],
     "sources": [{"title": "Tomato viruses (University of Minnesota Extension)", "url": "https://extension.umn.edu/disease-management/tomato-viruses"}]
   },
   "tomato_yellow_leaf_curl": {
     "summary": "A virus carried between nearby plants by whiteflies, and over longer distances on infected transplants.",
-    "steps": ["Remove diseased plants while only a few are affected.", "Protect young plants from whiteflies with fine-mesh row covers.", "Next season, use resistant varieties and whitefly-free transplants."],
-    "sources": [{"title": "Tomato yellow leaf curl (UC Statewide IPM Program)", "url": "https://ipm.ucanr.edu/agriculture/tomato/tomato-yellow-leaf-curl/"}]
+    "steps": ["Remove the sick plant while only a few are affected.", "Look under the leaves for tiny white insects called whiteflies, which carry the virus. Wash them off with a strong spray of water.", "Hang yellow sticky traps near the plants to catch whiteflies.", "Neem oil only works on the whiteflies it touches, so cover the undersides of the leaves.", "Check new plants for whiteflies before you bring them home."],
+    "farm": ["Remove diseased plants while only a few are affected.", "Protect young plants from whiteflies with fine-mesh row covers.", "Next season, use resistant varieties and whitefly-free transplants."],
+    "sources": [{"title": "Tomato yellow leaf curl (UC Statewide IPM Program)", "url": "https://ipm.ucanr.edu/agriculture/tomato/tomato-yellow-leaf-curl/"}, {"title": "Whiteflies (UC Statewide IPM Program)", "url": "https://ipm.ucanr.edu/home-and-landscape/whiteflies/"}]
   },
   "tomato_leaf_mold": {
-    "summary": "A fungal disease driven by humidity, most severe at 85% relative humidity or higher. Common in greenhouses and tunnels.",
-    "steps": ["Lower humidity with venting and fans, and by raising tunnel sides.", "Space, stake and prune plants for airflow.", "Use drip irrigation and avoid wetting the leaves.", "Remove and destroy infected residue. Resistant varieties help, but each covers only some races of the fungus."],
+    "summary": "A fungal disease that needs very damp air, 85% humidity or more. Common in greenhouses and covered spaces.",
+    "steps": ["Move more air around the plant: space plants out, tie them to a stake and trim crowded leaves.", "Water the soil, not the leaves.", "If plants are under a cover or in a closed space, open it up to let damp air out.", "Remove and destroy infected leaves and old plants."],
+    "clean_pots": true,
+    "farm": ["Lower humidity with venting and fans, and by raising tunnel sides.", "Space, stake and prune plants for airflow.", "Use drip irrigation and avoid wetting the leaves.", "Remove and destroy infected residue. Resistant varieties help, but each covers only some races of the fungus."],
     "weather": {"likes": "humid", "temp_c": [10, 32], "note": "It needs humid air, 85% or more. Inside a greenhouse or tunnel the air can be much damper than this outdoor forecast."},
     "sources": [{"title": "Tomato leaf mold (University of Minnesota Extension)", "url": "https://extension.umn.edu/disease-management/tomato-leaf-mold"}, {"title": "Tomato, leaf mold (UMass Amherst)", "url": "https://ag.umass.edu/vegetable/fact-sheets/tomato-leaf-mold"}]
   },
   "grape_black_rot": {
     "summary": "A fungal disease that survives winter in shrivelled, mummified berries and infected canes.",
-    "steps": ["Remove mummified berries, starting with those still hanging in the canopy.", "Prune out infected canes, and burn or bury the material before spring growth begins.", "For new vines, pick a sunny spot with good air movement so leaves dry quickly.", "If you spray, the key window runs from early bloom to three or four weeks after bloom."],
+    "steps": ["Remove dried, shrivelled berries, starting with those still hanging on the vine.", "Prune out infected stems and destroy them before new growth starts.", "Plant new vines in a sunny spot with good air movement so leaves dry quickly."],
+    "farm": ["Remove mummified berries, starting with those still hanging in the canopy.", "Prune out infected canes, and burn or bury the material before spring growth begins.", "For new vines, pick a sunny spot with good air movement so leaves dry quickly.", "If you spray, the key window runs from early bloom to three or four weeks after bloom."],
     "weather": {"likes": "wet", "temp_c": [16, 29], "note": "The warmer it is, the less time leaves need to stay wet: about nine hours at 16°C, but six at 27°C."},
     "sources": [{"title": "Grape black rot (Ohio State University Extension)", "url": "https://ohioline.osu.edu/factsheet/plpath-fru-24"}, {"title": "Grape disease: black rot (Penn State Extension)", "url": "https://extension.psu.edu/grape-disease-black-rot"}]
   }

@@ -19,6 +19,7 @@ EXPERIMENTS = {
     "E4": ("E2", ["plantdoc"], STRONG, 20, 3e-4),     # lab first, then field
     "E5": (None, ["india"], STRONG, 15, 3e-4),        # Indian photos only
     "E6": (None, ["plantdoc", "india"], STRONG, 16, 3e-4),  # field photos plus Indian photos
+    "E7": (None, ["plantdoc", "india", "chilli_field"], STRONG, 16, 3e-4),  # E6 plus chilli plants
 }
 
 

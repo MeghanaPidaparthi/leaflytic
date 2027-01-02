@@ -1,4 +1,4 @@
-"""Compare the current model with the two trained on Indian photos.
+"""Compare the current model with the ones trained on Indian photos.
 
 python ml/evaluate_india.py        scores the Indian and PlantDoc validation and test photos.
 """
@@ -10,7 +10,7 @@ from common import LABELS, ROOT, build_model
 from evaluate import ece, fit_temperature, logits_for, score, sweep
 
 OLD = 27  # classes the v1 model knows
-MODELS = ("E3", "E5", "E6")
+MODELS = ("E3", "E5", "E6", "E7")
 
 
 def load(name):
@@ -42,6 +42,8 @@ def main():
             r[source]["val_sweep"] = sweep((vl / t).softmax(1), vy)
             r[source]["recall"] = {LABELS[c]: [int((ty == c).sum()), round((pred[ty == c] == c).float().mean().item(), 2)]
                                    for c in ty.unique().tolist()}
+        # Whole chilli plants: same place as the E7 training photos, different plants.
+        r["chilli_field"] = score(*logits_for(model, "chilli_field", "test"))
         out[name] = r
         print(name, {k: (v["test"]["accuracy"] if "test" in v else v["accuracy"]) for k, v in r.items()}, flush=True)
     json.dump(out, open(ROOT / "results" / "metrics_india.json", "w"), indent=2)

@@ -11,5 +11,16 @@
     "plantdoc/test": 236,
     "plantdoc/val": 341,
     "plantdoc/train": 1925
+  },
+  "india": {
+    "leaf_photos": 8345,
+    "lab_photo_copies_removed": 355,
+    "rotated_copies_removed": 652,
+    "same_leaf_or_over_cap_removed": 3414,
+    "images_used": {
+      "test": 804,
+      "val": 768,
+      "train": 2352
+    }
   }
 }

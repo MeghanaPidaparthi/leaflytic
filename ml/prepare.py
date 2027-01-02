@@ -48,6 +48,7 @@ def leaf_group(path, cls, leaf_map):
 
 
 def plantvillage(classes, rng):
+    classes = [c for c in classes if c["plantvillage_name"]]
     leaf_map = json.load(open(RAW / "PV" / "leaf-map.json"))
     rows, known, total = [], 0, 0
     for c in classes:
@@ -67,7 +68,7 @@ def plantvillage(classes, rng):
 
 
 def plantdoc(classes, rng):
-    by_folder = {c["plantdoc_name"]: c["unified_name"] for c in classes}
+    by_folder = {c["plantdoc_name"]: c["unified_name"] for c in classes if c["plantdoc_name"]}
     files = [(s, by_folder[d.name], p) for s in ("train", "test")
              for d in sorted((RAW / "PlantDoc" / s).iterdir()) if d.name in by_folder
              for p in sorted(d.iterdir())]
